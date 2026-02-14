@@ -1,0 +1,87 @@
+.hero-trust-wrapper {
+    background-color: #0A0A0A;
+    margin-top: 64px;
+    padding: 60px 40px;
+    border-radius: 24px;
+
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.hero-trust {
+    font-size: .75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: .12em;
+    margin-bottom: 32px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.trust-logos {
+    display: flex;
+    gap: 48px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.trust-icon {
+    font-size: 1.2rem;
+}
+
+.trust-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Brand Colors */
+.shopee .trust-name {
+    color: #f53d2d;
+}
+
+.shopee .trust-icon {
+    color: #f53d2d;
+}
+
+.lazada .trust-name {
+    color: #1016ff;
+}
+
+.lazada .trust-icon {
+    color: #1016ff;
+}
+
+.tiktok .trust-name {
+    color: #ffffff;
+}
+
+.tiktok .trust-icon {
+    color: #ffffff;
+}
+
+.facebook .trust-name {
+    color: #1877f2;
+}
+
+.facebook .trust-icon {
+    color: #1877f2;
+}
+
+.instagram .trust-name {
+    color: #c32aa3;
+}
+
+.instagram .trust-icon {
+    color: #c32aa3;
+}

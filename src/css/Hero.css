@@ -1,0 +1,212 @@
+/* ─── HERO ─── */
+.hero {
+    text-align: center;
+    padding: 160px 32px 80px;
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    translate: -50% 0;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hero>* {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 18px;
+    border: 1px solid var(--border-light);
+    border-radius: 999px;
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+    background: var(--surface);
+}
+
+.badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--primary);
+    animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+
+    0%,
+    100% {
+        opacity: 1;
+        box-shadow: 0 0 0 0 var(--primary-glow);
+    }
+
+    50% {
+        opacity: .7;
+        box-shadow: 0 0 0 6px transparent;
+    }
+}
+
+.hero-title {
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -.03em;
+    margin-bottom: 24px;
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, var(--primary) 0%, #ffb347 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 56px;
+}
+
+/* ─── Hero Visual (Image) ─── */
+.hero-visual {
+    margin: 0 auto 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+}
+
+.hero-visual img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, .5);
+}
+
+
+.hero-trust-wrapper {
+    background-color: #0A0A0A;
+    margin-top: 64px;
+    padding: 60px 40px;
+    border-radius: 24px;
+
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.hero-trust {
+    font-size: .75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: .12em;
+    margin-bottom: 32px;
+    text-transform: uppercase;
+}
+
+.trust-logos {
+    display: flex;
+    gap: 48px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.trust-icon {
+    font-size: 1.2rem;
+}
+
+.trust-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Brand Colors */
+.shopee .trust-name {
+    color: #f53d2d;
+}
+
+.shopee .trust-icon {
+    color: #f53d2d;
+}
+
+.lazada .trust-name {
+    color: #1016ff;
+}
+
+.lazada .trust-icon {
+    color: #1016ff;
+}
+
+.tiktok .trust-name {
+    color: #ffffff;
+}
+
+.tiktok .trust-icon {
+    color: #ffffff;
+}
+
+.facebook .trust-name {
+    color: #1877f2;
+}
+
+.facebook .trust-icon {
+    color: #1877f2;
+}
+
+.instagram .trust-name {
+    color: #c32aa3;
+}
+
+.instagram .trust-icon {
+    color: #c32aa3;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 130px 20px 60px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,150 @@
+/* ─── Shared Design Tokens & Base Styles ─── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.homepage {
+    --primary: #ff6a00;
+    --primary-light: #ff8c33;
+    --primary-glow: rgba(255, 106, 0, .22);
+    --bg: #050505;
+    --bg-2: #0e0e18;
+    --surface: #141420;
+    --surface-2: #1a1a2a;
+    --border: #1e1e2e;
+    --border-light: #2a2a3d;
+    --text: #f0f0f5;
+    --text-muted: #9494a8;
+    --radius: 12px;
+
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.homepage *,
+.homepage *::before,
+.homepage *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.homepage a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.homepage ul {
+    list-style: none;
+}
+
+/* ─── Shared Buttons ─── */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 28px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 600;
+    border-radius: var(--radius);
+    font-size: .95rem;
+    transition: transform .2s, box-shadow .2s, background .2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px var(--primary-glow);
+    background: var(--primary-light);
+}
+
+.btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: var(--text-muted);
+    font-weight: 500;
+    border-radius: var(--radius);
+    transition: color .2s;
+}
+
+.btn-ghost:hover {
+    color: var(--text);
+}
+
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 28px;
+    border: 1.5px solid var(--border-light);
+    color: var(--text);
+    font-weight: 600;
+    border-radius: var(--radius);
+    font-size: .95rem;
+    transition: border-color .2s, background .2s;
+}
+
+.btn-outline:hover {
+    border-color: var(--primary);
+    background: rgba(255, 106, 0, .06);
+}
+
+.btn-lg {
+    padding: 16px 36px;
+    font-size: 1.05rem;
+}
+
+.btn-arrow {
+    transition: transform .2s;
+}
+
+.btn-primary:hover .btn-arrow {
+    transform: translateX(4px);
+}
+
+/* ─── Shared Section Styles ─── */
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 32px;
+}
+
+.section-label {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: -.02em;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+    max-width: 560px;
+    margin: 0 auto 56px;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+.text-left {
+    text-align: left !important;
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 72px 20px;
+    }
+}

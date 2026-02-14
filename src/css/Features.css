@@ -1,0 +1,129 @@
+/* ─── PLATFORM FEATURES ─── */
+.platform-features {
+    padding: 0;
+    background: rgba(30, 30, 30, 0.3);
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.platform-features .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 100px 32px;
+}
+
+.platform-features .section-title {
+    margin-bottom: 48px;
+    font-size: 2.5rem;
+}
+
+.features-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.feature-item {
+    padding: 24px 32px;
+    cursor: pointer;
+    border-left: 2px solid transparent;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.feature-item:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.feature-item.active {
+    border-left-color: var(--primary);
+}
+
+.feature-item h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+
+.feature-item.active h3 {
+    color: var(--primary);
+}
+
+.feature-item p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+    max-width: 400px;
+}
+
+.feature-item.active p {
+    opacity: 1;
+    color: var(--text-muted);
+}
+
+/* ─── Preview Area ─── */
+.features-preview {
+    position: sticky;
+    top: 100px;
+}
+
+.preview-container {
+    position: relative;
+    background: #000;
+    border-radius: 24px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+}
+
+.preview-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.preview-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(255, 106, 0, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+@media (max-width: 1024px) {
+    .features-layout {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .features-preview {
+        position: static;
+        order: -1;
+    }
+
+    .feature-item {
+        padding: 20px;
+    }
+}
