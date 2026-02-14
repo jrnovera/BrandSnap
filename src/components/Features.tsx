@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import '../css/Features.css';
+import platformImage from '../assets/images/platform.png';
 
 export default function Features() {
     const [activeTab, setActiveTab] = useState(0);
@@ -52,7 +53,7 @@ export default function Features() {
 
                     <div className="features-preview">
                         <div className="preview-container">
-                            <img src="src/assets/images/platform.png" alt="Platform Preview" />
+                            <img src={platformImage} alt="Platform Preview" />
                             <div className="preview-glow" />
                         </div>
                     </div>

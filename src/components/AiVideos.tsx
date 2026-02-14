@@ -1,4 +1,5 @@
 import '../css/AiVideos.css';
+import livePreviewImage from '../assets/images/livepreview.png';
 
 export default function AiVideos() {
     return (
@@ -45,7 +46,7 @@ export default function AiVideos() {
                             <span className="live-dot"></span>
                             LIVE PREVIEW
                         </div>
-                        <img src="src/assets/images/livepreview.png" alt="Live Preview" />
+                        <img src={livePreviewImage} alt="Live Preview" />
                     </div>
                 </div>
             </div>

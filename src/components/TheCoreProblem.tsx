@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import '../css/TheCoreProblem.css';
+import theCoreProblemImg from '../assets/images/thecoreproblemImg.png';
 
 export default function TheCoreProblem() {
     const [activeIndex, setActiveIndex] = useState(0);
@@ -64,7 +65,7 @@ export default function TheCoreProblem() {
                                 </div>
                             </div>
                             <div className="browser-content">
-                                <img src="src/assets/images/thecoreproblemImg.png" alt="Product Comparison" />
+                                <img src={theCoreProblemImg} alt="Product Comparison" />
                             </div>
                         </div>
                     </div>

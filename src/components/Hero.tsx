@@ -1,6 +1,7 @@
 
 
 import '../css/Hero.css';
+import heroImage from '../assets/images/hero.png';
 
 export default function Hero() {
     return (
@@ -32,7 +33,7 @@ export default function Hero() {
 
             {/* Hero visual mockup */}
             <div className="hero-visual">
-                <img src="src/assets/images/hero.png" alt="" />
+                <img src={heroImage} alt="" />
             </div>
 
 
