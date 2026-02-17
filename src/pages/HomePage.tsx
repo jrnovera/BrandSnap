@@ -7,17 +7,21 @@ import Features from '../components/Features';
 import AiVideos from '../components/AiVideos';
 import Faq from '../components/Faq';
 import CTA from '../components/CTA';
-import TheCoreProblem from '../components/TheCoreProblem';
+
 import TrustedBySeller from '../components/TrustedBySeller';
+
+import Delivers from '../components/Delivers';
 
 export default function HomePage() {
     return (
         <div className="homepage">
             <Navbar />
             <Hero />
-            <TheCoreProblem />
             <TrustedBySeller />
+            <Delivers />
+
             <HowItWorks />
+
             <Features />
             <AiVideos />
             <Faq />

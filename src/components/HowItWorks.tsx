@@ -50,7 +50,7 @@ export default function HowItWorks() {
                     <path d="M17 19h4" />
                 </svg>
             ),
-            isActive: true
+            isActive: false
         }
     ];
 

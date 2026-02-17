@@ -2,7 +2,7 @@
 .hero {
     text-align: center;
     padding: 160px 32px 80px;
-    max-width: 900px;
+    max-width: 1200px;
     margin: 0 auto;
     position: relative;
 }
@@ -30,13 +30,14 @@
     align-items: center;
     gap: 8px;
     padding: 6px 18px;
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--primary);
     border-radius: 999px;
     font-size: .8rem;
     font-weight: 500;
-    color: var(--text-muted);
+    color: var(--primary);
     margin-bottom: 28px;
     background: var(--surface);
+
 }
 
 .badge-dot {
@@ -67,6 +68,7 @@
     line-height: 1.12;
     letter-spacing: -.03em;
     margin-bottom: 24px;
+    color: var(--text);
 }
 
 .text-gradient {
@@ -79,7 +81,7 @@
 .hero-subtitle {
     font-size: 1.15rem;
     color: var(--text-muted);
-    max-width: 600px;
+    max-width: 700px;
     margin: 0 auto 40px;
     line-height: 1.7;
 }
@@ -104,8 +106,10 @@
 .hero-visual img {
     max-width: 100%;
     height: auto;
-    border-radius: 16px;
-    box-shadow: 0 20px 80px rgba(0, 0, 0, .5);
+    border-radius: 24px;
+    box-shadow: 0 30px 100px rgba(0, 0, 0, .6);
+    transform: scale(1.05);
+    /* Slight scale to make it feel even larger */
 }
 
 
@@ -148,6 +152,16 @@
 
 .trust-icon {
     font-size: 1.2rem;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trust-icon svg {
+    width: 100%;
+    height: 100%;
 }
 
 .trust-name {
@@ -194,6 +208,36 @@
 
 .instagram .trust-icon {
     color: #c32aa3;
+}
+
+
+/* ─── Play Icon ─── */
+.play-icon-container {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    transition: all 0.2s ease;
+}
+
+.play-icon {
+    width: 14px;
+    height: 14px;
+    color: var(--primary);
+    margin-left: 2px;
+    transition: all 0.2s ease;
+}
+
+.btn-outline:hover .play-icon-container {
+    background: var(--primary);
+}
+
+.btn-outline:hover .play-icon {
+    color: #fff;
 }
 
 @media (max-width: 768px) {

@@ -1,0 +1,261 @@
+.delivers-section {
+    padding: 80px 0;
+    background: #0a0a0f;
+    width: 100%;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+}
+
+.delivers-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.delivers-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.delivers-header h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.delivers-header h2 span {
+    color: #ff6b2b;
+}
+
+.delivers-header p {
+    font-size: 18px;
+    color: #a0a0ab;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.delivers-orange-bar {
+    background: linear-gradient(90deg, #ff6b2b 0%, #ff8c42 100%);
+    border-radius: 12px;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    align-items: center;
+    margin-bottom: 60px;
+    box-shadow: 0 10px 30px rgba(255, 107, 43, 0.2);
+}
+
+.delivers-orange-bar p {
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.delivers-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 48px;
+    align-items: stretch;
+    /* This makes both sides same height */
+}
+
+.delivers-text-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 100%;
+}
+
+.delivers-block {
+    padding: 24px 32px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-left: 4px solid transparent;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.delivers-block.active {
+    background: rgba(18, 14, 12, 0.8);
+    border-color: rgba(42, 26, 20, 0.5);
+    border-left: 4px solid #ff6b2b;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.delivers-block h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.delivers-block.active h3 {
+    color: #ff6b2b;
+}
+
+.delivers-block p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #a0a0ab;
+}
+
+.delivers-image-container {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    height: 100%;
+    /* Matches the grid height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1a1a1f;
+}
+
+.delivers-image-container img,
+.delivers-carousel {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* Ensure the whole image is visible */
+    display: block;
+    border-radius: 20px;
+}
+
+/* Force static image and carousel to behave identically */
+.delivers-image-container .fade-in-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Carousel Styles */
+.delivers-carousel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.carousel-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.carousel-img.active {
+    opacity: 1;
+}
+
+/* Navigation Arrows */
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(8px);
+}
+
+.carousel-arrow:hover {
+    background: rgba(255, 106, 0, 0.7);
+    border-color: rgba(255, 106, 0, 0.8);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-arrow svg {
+    width: 20px;
+    height: 20px;
+}
+
+.carousel-arrow-left {
+    left: 16px;
+}
+
+.carousel-arrow-right {
+    right: 16px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 5;
+}
+
+.carousel-dots .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-dots .dot.active {
+    background: var(--primary);
+    width: 24px;
+    border-radius: 4px;
+}
+
+.fade-in-image {
+    animation: deliverFadeIn 0.5s ease-out forwards;
+}
+
+@keyframes deliverFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 968px) {
+    .delivers-content {
+        grid-template-columns: 1fr;
+    }
+
+    .delivers-orange-bar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 24px;
+    }
+
+    .delivers-header h2 {
+        font-size: 32px;
+    }
+
+    .delivers-image-container {
+        aspect-ratio: 16/10;
+        height: auto;
+    }
+}

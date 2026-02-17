@@ -42,10 +42,7 @@ export default function AiVideos() {
 
                 <div className="ai-video-preview">
                     <div className="phone-mockup">
-                        <div className="live-badge">
-                            <span className="live-dot"></span>
-                            LIVE PREVIEW
-                        </div>
+
                         <img src={livePreviewImage} alt="Live Preview" />
                     </div>
                 </div>

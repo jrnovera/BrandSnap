@@ -1,0 +1,636 @@
+/* ========================================
+   RESPONSIVE STYLES FOR ALL COMPONENTS
+   Mobile-first comprehensive responsive design
+   ======================================== */
+
+/* ─── HERO RESPONSIVE ─── */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 130px 32px 60px;
+        max-width: 900px;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.05rem;
+        max-width: 580px;
+    }
+
+    .hero-image {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 110px 20px 40px;
+    }
+
+    .hero-badge {
+        font-size: .72rem;
+        padding: 8px 14px;
+    }
+
+    .hero-title {
+        font-size: 2rem !important;
+        line-height: 1.15;
+    }
+
+    .hero-subtitle {
+        font-size: .95rem;
+        max-width: 100%;
+        padding: 0 8px;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .hero-cta .btn-primary,
+    .hero-cta .btn-outline {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 24px;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        margin-top: 32px;
+        transform: none !important;
+    }
+
+    .play-icon-container {
+        width: 24px;
+        height: 24px;
+        margin-right: 8px;
+    }
+
+    .play-icon {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 100px 16px 32px;
+    }
+
+    .hero-badge {
+        font-size: .68rem;
+        padding: 6px 12px;
+    }
+
+    .hero-title {
+        font-size: 1.6rem !important;
+    }
+
+    .hero-subtitle {
+        font-size: .88rem;
+    }
+
+    .hero-cta .btn-primary,
+    .hero-cta .btn-outline {
+        padding: 12px 20px;
+        font-size: .88rem;
+    }
+}
+
+/* ─── TRUSTED BY SELLERS RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .hero-trust-wrapper {
+        padding: 40px 20px;
+        margin-top: 40px;
+    }
+
+    .hero-trust {
+        font-size: .65rem;
+        margin-bottom: 20px;
+    }
+
+    .trust-logos {
+        gap: 20px 28px;
+        justify-content: center;
+    }
+
+    .trust-item {
+        gap: 6px;
+    }
+
+    .trust-icon {
+        width: 16px !important;
+        height: 16px !important;
+        font-size: 1rem;
+    }
+
+    .trust-name {
+        font-size: .9rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-trust-wrapper {
+        padding: 32px 16px;
+    }
+
+    .trust-logos {
+        gap: 16px 24px;
+    }
+
+    .trust-name {
+        font-size: .82rem !important;
+    }
+
+    .trust-icon {
+        width: 14px !important;
+        height: 14px !important;
+    }
+}
+
+/* ─── FEATURES RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .platform-features {
+        padding: 60px 0;
+    }
+
+    .features-container {
+        padding: 0 20px;
+    }
+
+    .features-main-title {
+        font-size: 2rem;
+        margin-bottom: 28px;
+        text-align: center;
+    }
+
+    .features-layout {
+        grid-template-columns: 1fr !important;
+        gap: 32px;
+    }
+
+    .features-right {
+        order: -1;
+    }
+
+    .feature-item {
+        padding: 16px 20px;
+    }
+
+    .feature-item h3 {
+        font-size: 1.1rem;
+    }
+
+    .feature-item p {
+        font-size: .85rem;
+    }
+
+    .window-header {
+        padding: 12px 16px;
+    }
+
+    .feature-tag {
+        font-size: 9px;
+        padding: 4px 10px;
+    }
+
+    .preview-image-wrapper {
+        padding: 16px;
+        min-height: 250px;
+    }
+
+    .mac-window-frame {
+        border-radius: 14px;
+    }
+
+    .dot {
+        width: 8px;
+        height: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .features-main-title {
+        font-size: 1.7rem;
+    }
+
+    .feature-item h3 {
+        font-size: 1rem;
+    }
+
+    .preview-image-wrapper {
+        padding: 12px;
+        min-height: 200px;
+    }
+}
+
+/* ─── DELIVERS RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .delivers-section {
+        padding: 60px 0;
+    }
+
+    .delivers-container {
+        padding: 0 20px;
+    }
+
+    .delivers-header h2 {
+        font-size: 2rem;
+    }
+
+    .delivers-header p {
+        font-size: .95rem;
+    }
+
+    .delivers-orange-bar {
+        flex-direction: column;
+        gap: 8px;
+        padding: 16px 20px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+    }
+
+    .delivers-orange-bar p {
+        font-size: .9rem;
+        gap: 8px;
+    }
+
+    .delivers-content {
+        grid-template-columns: 1fr !important;
+        gap: 28px;
+    }
+
+    .delivers-image-container {
+        order: -1;
+    }
+
+    .delivers-block {
+        padding: 18px;
+    }
+
+    .delivers-block h3 {
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+
+    .delivers-block p {
+        font-size: .88rem;
+    }
+
+    .carousel-arrow {
+        width: 34px;
+        height: 34px;
+    }
+
+    .carousel-arrow svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .carousel-arrow-left {
+        left: 10px;
+    }
+
+    .carousel-arrow-right {
+        right: 10px;
+    }
+
+    .carousel-dots {
+        bottom: 12px;
+        gap: 6px;
+    }
+
+    .carousel-dots .dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .carousel-dots .dot.active {
+        width: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .delivers-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .delivers-orange-bar p {
+        font-size: .82rem;
+    }
+
+    .delivers-block h3 {
+        font-size: 1.1rem;
+    }
+
+    .delivers-block p {
+        font-size: .82rem;
+    }
+}
+
+/* ─── THE CORE PROBLEM RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .core-problem .container {
+        padding: 60px 20px;
+    }
+
+    .core-problem .section-title {
+        font-size: 1.8rem;
+    }
+
+    .core-problem .section-subtitle {
+        font-size: .95rem;
+        margin-bottom: 32px;
+    }
+
+    .result-chain {
+        padding: 14px 16px;
+        gap: 8px;
+        margin-bottom: 40px;
+        border-radius: 10px;
+    }
+
+    .result-label {
+        font-size: .85rem;
+    }
+
+    .chain-item {
+        font-size: .8rem;
+    }
+
+    .arrow {
+        font-size: 1rem;
+    }
+
+    .problem-item {
+        padding: 18px 20px;
+    }
+
+    .problem-item h3 {
+        font-size: 1.1rem;
+        margin-bottom: 8px;
+    }
+
+    .problem-item p {
+        font-size: .85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .core-problem .section-title {
+        font-size: 1.5rem;
+    }
+
+    .result-chain {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
+
+/* ─── HOW IT WORKS RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .how-it-works {
+        padding-top: 48px;
+        padding-bottom: 60px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .how-it-works .section-title {
+        font-size: 1.8rem;
+    }
+
+    .how-it-works .section-subtitle {
+        font-size: .9rem;
+        margin-bottom: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .how-it-works .section-title {
+        font-size: 1.5rem;
+    }
+
+    .step-content h3 {
+        font-size: .88rem;
+    }
+
+    .step-content p {
+        font-size: .75rem;
+    }
+}
+
+/* ─── AI VIDEOS RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .ai-video {
+        padding: 60px 20px;
+    }
+
+    .ai-video-layout {
+        gap: 40px;
+    }
+
+    .ai-video-title {
+        font-size: 1.8rem !important;
+    }
+
+    .ai-video-description {
+        font-size: .9rem;
+    }
+
+    .coming-soon-label {
+        font-size: .7rem;
+    }
+
+    .phone-mockup {
+        max-width: 280px;
+    }
+
+    .ai-feature-item {
+        gap: 10px;
+    }
+
+    .check-icon {
+        width: 20px;
+        height: 20px;
+        min-width: 20px;
+        font-size: .75rem;
+    }
+
+    .feature-text {
+        font-size: .85rem;
+    }
+
+    .waitlist-btn {
+        padding: 12px 28px;
+        font-size: .9rem;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .ai-video {
+        padding: 48px 16px;
+    }
+
+    .ai-video-title {
+        font-size: 1.5rem !important;
+    }
+
+    .phone-mockup {
+        max-width: 240px;
+    }
+}
+
+/* ─── CTA RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .cta-section {
+        padding: 60px 20px 80px;
+    }
+
+    .cta-card {
+        padding: 55px 24px !important;
+        border-radius: 24px !important;
+    }
+
+    .cta-card h2 {
+        font-size: 2rem !important;
+    }
+
+    .cta-card p {
+        font-size: .95rem;
+        margin-bottom: 32px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .btn-cta-primary,
+    .btn-cta-outline {
+        width: 100%;
+        padding: 14px 28px;
+        font-size: .95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .cta-section {
+        padding: 48px 16px 60px;
+    }
+
+    .cta-card h2 {
+        font-size: 1.7rem !important;
+    }
+
+    .cta-card p {
+        font-size: .88rem;
+    }
+
+    .btn-cta-primary,
+    .btn-cta-outline {
+        font-size: .88rem;
+        padding: 12px 24px;
+    }
+}
+
+/* ─── FAQ RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .faq {
+        padding: 0 20px;
+    }
+
+    .faq-list {
+        max-width: 100%;
+    }
+
+    .faq-question {
+        font-size: .92rem;
+        padding: 18px 0;
+    }
+
+    .faq-toggle {
+        width: 28px;
+        height: 28px;
+        font-size: 1.2rem;
+        border-radius: 6px;
+    }
+
+    .faq-answer p {
+        font-size: .85rem;
+    }
+}
+
+/* ─── FOOTER RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .footer-columns {
+        grid-template-columns: 1fr 1fr 1fr !important;
+        gap: 20px;
+    }
+
+    .footer-col {
+        text-align: left !important;
+    }
+
+    .footer-col ul {
+        align-items: flex-start !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-columns {
+        grid-template-columns: 1fr !important;
+        gap: 24px;
+    }
+
+    .footer-col {
+        text-align: center !important;
+    }
+
+    .footer-col ul {
+        align-items: center !important;
+    }
+}
+
+/* ─── GLOBAL BUTTON RESPONSIVE ─── */
+@media (max-width: 768px) {
+
+    .btn-primary,
+    .btn-outline {
+        padding: 12px 24px;
+        font-size: .9rem;
+    }
+
+    .btn-lg {
+        padding: 14px 28px;
+        font-size: .95rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .btn-primary,
+    .btn-outline {
+        padding: 10px 20px;
+        font-size: .85rem;
+    }
+
+    .btn-lg {
+        padding: 12px 24px;
+        font-size: .9rem;
+    }
+}
+
+/* ─── GLOBAL OVERFLOW FIX ─── */
+html,
+body {
+    overflow-x: hidden;
+}

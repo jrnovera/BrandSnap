@@ -1,19 +1,25 @@
 
 
 import '../css/Hero.css';
-import heroImage from '../assets/images/hero.png';
+import heroImage from '../assets/images/hero1.png';
+
 
 export default function Hero() {
     return (
         <section className="hero">
             <div className="hero-badge">
                 <span className="badge-dot" />
-                AI-Powered Content Engine
+                New: AI Video Generation Beta
             </div>
 
             <h1 className="hero-title">
-                Generate <span className="text-gradient">Marketplace-Native</span>{' '}
-                Content in Seconds
+                Generate Marketplace-
+                <br />
+                Native{' '}
+
+                <span className="text-gradient">Content in
+                    <br />
+                    Seconds</span>
             </h1>
 
             <p className="hero-subtitle">
@@ -27,6 +33,11 @@ export default function Hero() {
                     <span className="btn-arrow">→</span>
                 </a>
                 <a href="#demo" className="btn-outline btn-lg">
+                    <span className="play-icon-container">
+                        <svg className="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </span>
                     Join Video Waitlist
                 </a>
             </div>
